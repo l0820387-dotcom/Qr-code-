@@ -1,0 +1,6 @@
+{
+  "name": "QRX Pro",
+  "description": "Premium QR & Barcode suite with dynamic generation, real-time scanning, and cloud sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
